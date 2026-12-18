@@ -1,0 +1,29 @@
+# Your own work, not the roadmap
+notebook/
+labs/
+projects/
+data/
+*.ipynb_checkpoints/
+
+# Models and datasets
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+models/
+outputs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Tooling
+.DS_Store
+wandb/
+mlruns/
+.ruff_cache/
+.pytest_cache/
